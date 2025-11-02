@@ -1,0 +1,7 @@
+{
+  "name": "Larache Guide",
+  "description": "A modern, responsive, bilingual (Arabic/French) web platform that serves as the single authoritative digital guide for the city of Larache, Morocco. It functions as a local ecosystem for residents and visitors, providing a comprehensive directory, interactive map, and community features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
